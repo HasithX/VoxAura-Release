@@ -7,12 +7,12 @@
 
 ---
 
-### Download v1.0.0
-- **[Download VoxAura-v1.0-release.apk](./VoxAura-v1.0-release.apk)** (`arm64-v8a` · ~21.7 MB)
+### Download v1.1.0 (Latest)
+- **[Download VoxAura-v1.1-release.apk](./VoxAura-v1.1-release.apk)** (`arm64-v8a` · ~21.9 MB)
 
-### Highlights (v1.0.0)
-- **Dual Sing Mode:** Sing over **Karaoke Instrumentals** or use **Original Mic-Only Sing-Along** (hear the original song through earphones while recording only your isolated voice).
-- **Scrub-Back Punch-In (`Re-Sing Here`):** Made a mistake mid-song? Scrub back or tap any lyric line, hear a **3-second pre-roll**, and re-sing from that exact spot with a click-free **20ms equal-power crossfade** (+ Undo Punch stack).
-- **On-Device Noise Shield & 5-Stage Vocal DSP:** Adaptive stationary noise suppression, 95Hz HPF, 3-band EQ + De-Esser, Optical Compressor, Stereo Freeverb, and 6 studio presets (`Studio Pop`, `Sinhala Classic Hall`, `Warm Acoustic`, `Lo-Fi Velvet`, `Stage Concert`, `Pure Clean`).
-- **3-Tier Sinhala & Global Lyrics Engine:** Community Lyrics Vault + LRCLIB synced lyrics + Tap-Lyric-to-Seek + A-B Loop Practice mode.
-- **Zero-FFmpeg Hardware Export:** Export **256 kbps `.m4a`** audio covers or **720×1280 neon audio-reactive `.mp4` Lyric Reels** straight to `Music/VoxAura` or `Movies/VoxAura`.
+### What's New in v1.1.0
+- **Fixed Mix Studio Playback & Low-RAM `Float32` DSP:** Resolved Android AudioFocus interruption during recording and versioned preview playback so Mix Studio plays smoothly every time.
+- **True `.mp3` Export + `.m4a` & `.mp4` Lyric Reels:** Export 192 kbps `.mp3`, 256 kbps `.m4a`, or 720×1280 neon audio-reactive `.mp4` Lyric Reels straight to `Music/VoxAura` or `Movies/VoxAura`.
+- **4-Tier Sinhala & Global Lyrics Engine:** Searches **Community Vault → LRCLIB → YouTube Music Official Lyrics → SinhalaSongBook** (auto-stripping guitar chords) plus in-booth Search/Fix & plain-lyrics Teleprompter auto-scroll.
+- **Smart Lyrics Follow & Instrumental Break Cues:** Sticky **"Now Singing"** banner + **"Follow Live"** button whenever you scroll away, plus **Intro & Mid-Song Music Break Countdown Cues** (`3 - 2 - 1 - SING!`).
+- **Live Autocomplete Search, Notifications & Exit Prompts:** Results update as you type, native stage/export Android notifications, and safe exit/leave confirmation dialogs.
