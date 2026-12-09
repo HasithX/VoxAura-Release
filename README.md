@@ -7,14 +7,13 @@
 
 ---
 
-### Download v1.1.1 (Latest)
-- **[Download VoxAura-v1.1.1-release.apk](./VoxAura-v1.1.1-release.apk)** (`arm64-v8a` · ~21.9 MB)
+### Download v1.1.2 (Latest)
+- **[Download VoxAura-v1.1.2-release.apk](./VoxAura-v1.1.2-release.apk)** (`arm64-v8a` · ~21.9 MB)
 
-### What's New in v1.1.1
-- **Constant-Memory Streaming Mix Studio (`< 1 MB` RAM):** Replaced full-file WAV/float array allocations with 4096-frame chunked `StreamMixer`, stateful `VocalFxProcessor`, and `MidSideVocalSuppressor`, eliminating OOM freezes on half-song and full-song recordings.
-- **Dedicated Native Android Preview Player:** Replaced dual-`just_audio` preview playback with an isolated `MediaPlayer` channel (`USAGE_MEDIA` / `CONTENT_TYPE_MUSIC`), fixing the Mix Studio Play button freeze.
-- **Instant `Studio Mix` / `Raw Mic` Audition Toggle & Diagnostics:** Switch directly between your processed vocal mix and raw mic take in Mix Studio, with clear playback diagnostics on Play tap.
-- **MediaCodec EOS Drain Hardening:** Bounded EOS drain loops and fast-path stereo 48 kHz conversion when decoding backing tracks.
+### What's New in v1.1.2
+- **Fixed Mix Studio `Isolate.run` Closure Capture Crash:** Moved mix rendering into top-level isolate helpers (`_MixRenderJob`, `_executeMixRenderJob`, `_runMixRenderInIsolate`) so Mix Studio never captures widget `State`, resolving the Studio Mix render/Play freeze and enabling `.mp3` / `.m4a` / `.mp4` Reel exports immediately after recording.
+- **Constant-Memory Streaming Mix Studio (`< 1 MB` RAM):** 4096-frame chunked `StreamMixer`, stateful `VocalFxProcessor`, and `MidSideVocalSuppressor` prevent memory spikes on both half-song and full-song takes.
+- **Dedicated Native Android Preview Player:** Isolated `MediaPlayer` channel (`USAGE_MEDIA` / `CONTENT_TYPE_MUSIC`) with 1-tap `Studio Mix` / `Raw Mic` audition toggle and MediaCodec EOS drain hardening.
 
 ### Highlighted Capabilities
 - **True `.mp3` Export + `.m4a` & `.mp4` Lyric Reels:** Export 192 kbps `.mp3`, 256 kbps `.m4a`, or 720×1280 neon audio-reactive `.mp4` Lyric Reels straight to `Music/VoxAura` or `Movies/VoxAura`.
